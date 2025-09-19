@@ -20,8 +20,8 @@ API construida con **FastAPI** para procesar archivos CSV de ventas, limpiar los
 1. **Clonar repositorio**
 
 ```bash
-git clone https://github.com/tu_usuario/etl-sales-api.git
-cd etl-sales-api
+git clone https://github.com/CesarAAR/api_etl_sales.git
+cd api_etl_sales
 ```
 
 2. **Crear entorno virtual**
